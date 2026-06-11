@@ -1,0 +1,6 @@
+{
+  "name": "Nationalist TV",
+  "description": "A premium, dark-themed IPTV and live stream player with built-in channels, custom M3U support, search, favorites, category filters, and advanced playback controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
